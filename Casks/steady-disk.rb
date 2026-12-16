@@ -1,6 +1,6 @@
 cask "steady-disk" do
-  version "1.8.1"
-  sha256 "7bc0bd594bf6debc3cf6152259ba2f7c078457c4229c8f22db76c0ed1f6f066d"
+  version "1.9.0"
+  sha256 "53b8d48f57f19507a09b1ccc42c8ada4f7140446f45c7c5a19525d97e01b98ea"
 
   url "https://github.com/HalilCem/SteadyDisk/releases/download/v#{version}/SteadyDisk-#{version}.dmg"
   name "Steady Disk"
